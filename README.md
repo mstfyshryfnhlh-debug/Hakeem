@@ -1,8 +1,8 @@
 <div align="center">
 
-# HAKEEM | حكيم
+[![Hakeem — One Medical Record. Smarter Healthcare.](assets/project-cover.svg)](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-39158)
 
-### One Medical Record. Smarter Healthcare.
+# HAKEEM | حكيم
 
 **Digital Egypt Pioneers Initiative (DEPI) — UI/UX Design Graduation Project**
 
@@ -35,6 +35,10 @@ Hakeem is a unified digital healthcare platform designed to simplify the patient
 
 The core concept is a unified medical record that helps patients organize their medical history, prescriptions and diagnostic results, while controlling access for authorized healthcare providers.
 
+![Conceptual map of the Hakeem healthcare ecosystem](assets/service-ecosystem.svg)
+
+*Conceptual visual summary of the case study's product scope.*
+
 ### 1.2 Problem Statement
 
 Patients often navigate disconnected healthcare services, rely on phone calls to discover appointment availability, experience waiting and travel burdens, and struggle to retain or share medical records and diagnostic reports. Providers also face appointment conflicts, fragmented patient information and difficulties coordinating results.
@@ -64,6 +68,8 @@ Hospital coordination and advance sharing of patient information before arrival 
 ### 1.5 Design Process and Timeline
 
 The final case study documents a **six-week, five-phase Design Thinking process**.
+
+![Six-week design thinking timeline](assets/design-process.svg)
 
 | Week | Phase | Design outputs |
 | --- | --- | --- |
@@ -169,6 +175,8 @@ The team explored solutions through brainstorming, feature prioritization and ca
 
 The visual direction emphasizes calm, focused healthcare experiences, a clear hierarchy, meaningful status colors and one prominent action per screen.
 
+![Color tokens from the Hakeem mobile design direction](assets/design-palette.svg)
+
 | Token | Specification |
 | --- | --- |
 | Brand teal | `#0C5363` |
@@ -187,6 +195,21 @@ The visual direction emphasizes calm, focused healthcare experiences, a clear hi
 The mobile design direction specifies 44 px minimum touch targets and 52 px buttons. These are design targets, not a certification of accessibility across every screen.
 
 [Case study design system](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-42814) · [Mobile design direction](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6089-5940) · [Partner design system](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6273-5939).
+
+### Selected Screen Gallery
+
+Explore the original high-fidelity screens directly in the final Figma file. The links below are curated by workflow; they are not recreated mockups.
+
+| Patient experience | Provider experience | Partner experience |
+| :--- | :--- | :--- |
+| [Welcome & onboarding ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6099-6272) | [Doctor schedule ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6104-8379) | [Laboratory dashboard ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6282-8281) |
+| [Home & discovery ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6089-6019) | [Appointment details ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6104-8513) | [Laboratory order ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6285-9109) |
+| [Doctor profile ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6091-5991) | [Shared patient records ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6104-8756) | [Results sign-off ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6288-9697) |
+| [Choose a time ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6100-6651) | [Write prescription ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6671-12620) | [Radiology dashboard ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6289-10970) |
+| [Booking confirmed ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6091-6076) | [Nurse schedule ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6105-8860) | [Study viewer & report ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6292-12208) |
+| [Medical records ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6189-10602) | [Visit report ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6105-9313) | [Team & roles ↗](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6298-17543) |
+
+**Original design artifacts:** [Wireframes](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8493-60262) · [Patient user flow](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8491-130808) · [Storyboards](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8559-19386) · [UI design system](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-42814).
 
 ### 4.3 Mobile Application
 
@@ -215,6 +238,19 @@ The mobile design direction specifies 44 px minimum touch targets and 52 px butt
 
 The final Figma file includes navigation between screens, component state changes, conditional interactions, overlays and animation states.
 
+#### Clinic booking — simplified flow
+
+```mermaid
+flowchart LR
+    A["Home"] --> B["Search doctors"] --> C["Doctor profile"] --> D["Choose a time"] --> E["Review booking"] --> F["Checkout"] --> G["Confirmation"]
+    classDef primary fill:#0C5363,color:#fff,stroke:#0C5363;
+    classDef secondary fill:#EFF8F7,color:#102A2E,stroke:#74C7BB;
+    class A,G primary;
+    class B,C,D,E,F secondary;
+```
+
+[See the full original patient user flow in Figma](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8491-130808). The diagram above is a simplified documentation view.
+
 Representative walkthroughs:
 
 1. **Clinic appointment:** [Home](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6089-6019) → [Doctor profile](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6091-5991) → [Choose time](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6100-6651) → [Review booking](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6100-6818) → [Checkout](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6161-9537) → [Confirmation](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6091-6076).
@@ -227,6 +263,8 @@ These links point to design frames. Open Present mode in Figma to interact with 
 ## 5. Testing and Quality Assurance
 
 The case study records a prototype task walkthrough and QA review dated **December 4, 2026**, covering booking and payments, home visits, laboratory results, and partner team permissions.
+
+![Design QA: 12 fixed, 2 addressed with assumptions, 1 not yet tested](assets/design-qa.svg)
 
 | Recorded QA finding | Count |
 | --- | ---: |
