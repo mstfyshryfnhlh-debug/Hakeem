@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Hakeem — One Medical Record. Smarter Healthcare.](assets/Frame%20433.png)](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-39158)
+<a href="https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-39158"><img src="assets/cover-rounded.svg" width="740" alt="Hakeem — Everything You Need In One Healthcare Platform"></a>
 
 # HAKEEM | حكيم
 
