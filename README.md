@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Hakeem — One Medical Record. Smarter Healthcare.](assets/project-cover.svg)](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-39158)
+[![Hakeem — One Medical Record. Smarter Healthcare.](assets/Frame%20433.webp)](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8353-39158)
 
 # HAKEEM | حكيم
 
@@ -35,10 +35,6 @@ Hakeem is a unified digital healthcare platform designed to simplify the patient
 
 The core concept is a unified medical record that helps patients organize their medical history, prescriptions and diagnostic results, while controlling access for authorized healthcare providers.
 
-![Conceptual map of the Hakeem healthcare ecosystem](assets/service-ecosystem.svg)
-
-*Conceptual visual summary of the case study's product scope.*
-
 ### 1.2 Problem Statement
 
 Patients often navigate disconnected healthcare services, rely on phone calls to discover appointment availability, experience waiting and travel burdens, and struggle to retain or share medical records and diagnostic reports. Providers also face appointment conflicts, fragmented patient information and difficulties coordinating results.
@@ -68,8 +64,6 @@ Hospital coordination and advance sharing of patient information before arrival 
 ### 1.5 Design Process and Timeline
 
 The final case study documents a **six-week, five-phase Design Thinking process**.
-
-![Six-week design thinking timeline](assets/design-process.svg)
 
 | Week | Phase | Design outputs |
 | --- | --- | --- |
@@ -238,18 +232,7 @@ Explore the original high-fidelity screens directly in the final Figma file. The
 
 The final Figma file includes navigation between screens, component state changes, conditional interactions, overlays and animation states.
 
-#### Clinic booking — simplified flow
-
-```mermaid
-flowchart LR
-    A["Home"] --> B["Search doctors"] --> C["Doctor profile"] --> D["Choose a time"] --> E["Review booking"] --> F["Checkout"] --> G["Confirmation"]
-    classDef primary fill:#0C5363,color:#fff,stroke:#0C5363;
-    classDef secondary fill:#EFF8F7,color:#102A2E,stroke:#74C7BB;
-    class A,G primary;
-    class B,C,D,E,F secondary;
-```
-
-[See the full original patient user flow in Figma](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8491-130808). The diagram above is a simplified documentation view.
+[See the full original patient user flow in Figma](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=8491-130808).
 
 Representative walkthroughs:
 
@@ -263,8 +246,6 @@ These links point to design frames. Open Present mode in Figma to interact with 
 ## 5. Testing and Quality Assurance
 
 The case study records a prototype task walkthrough and QA review dated **December 4, 2026**, covering booking and payments, home visits, laboratory results, and partner team permissions.
-
-![Design QA: 12 fixed, 2 addressed with assumptions, 1 not yet tested](assets/design-qa.svg)
 
 | Recorded QA finding | Count |
 | --- | ---: |
